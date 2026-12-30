@@ -20,3 +20,5 @@ services:
     image: rabbitmq
     ports:
       - 5672:5672
+    volumes:
+      - ./rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro

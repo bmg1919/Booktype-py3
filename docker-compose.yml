@@ -16,8 +16,15 @@ services:
 
   rabbit:
     image: rabbitmq
+    volumes:
+      - ./rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf
+
   bt:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: booktype/builder:latest
+
     # networks:
     #   - my_network
     ports:
