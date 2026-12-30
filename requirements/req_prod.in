@@ -14,7 +14,6 @@ Markdown
 django-filter
 Ebooklib
 GitPython
-psycopg[binary]
 
 requests[security]
 psycopg2-binary

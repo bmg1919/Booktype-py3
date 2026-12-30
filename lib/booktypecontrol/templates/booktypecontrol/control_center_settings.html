@@ -2,10 +2,16 @@
 {% load i18n static compress %}
 
 {% block extra_header %}
-  <script type="text/javascript">
-    var ALLOWED_MODULES ={{ valid_options|safe }},
-      CONTROL_CENTER_URL = "{% url 'control_center:settings' %}"
+  {{ valid_options|json_script:"allowed-modules-data" }}
+
+  <script>
+    const ALLOWED_MODULES = JSON.parse(document.getElementById('allowed-modules-data').textContent);
+    const CONTROL_CENTER_URL = "{% url 'control_center:settings' %}";
   </script>
+  <!-- <script type="text/javascript">
+    var ALLOWED_MODULES = {{ valid_options | safe }},
+      CONTROL_CENTER_URL = "{% url 'control_center:settings' %}"
+  </script> -->
 
   {% compress js %}
     <script type="text/javascript" src="{% static 'booktypecontrol/js/booktypecontrol.js' %}"></script>

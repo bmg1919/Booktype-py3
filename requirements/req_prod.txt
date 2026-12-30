@@ -78,10 +78,6 @@ pillow==12.2.0
     # via -r req_prod.in
 prompt-toolkit==3.0.52
     # via click-repl
-psycopg[binary]==3.3.4
-    # via -r req_prod.in
-psycopg-binary==3.3.4
-    # via psycopg
 psycopg2-binary==2.9.12
     # via -r req_prod.in
 python-dateutil==2.9.0.post0

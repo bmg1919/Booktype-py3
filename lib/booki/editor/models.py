@@ -580,7 +580,7 @@ class Chapter(models.Model):
             finally:
                 # get editor username from key
                 username = keys[0].rsplit(':', 1)[-1]
-                return username
+            return username
 
         return None
 

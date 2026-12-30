@@ -11,7 +11,9 @@ class BaseBooktypeForm(object):
 
     @classmethod
     def apply_class(cls, field, css_class):
-        field.widget.attrs['class'] = '%s form-control' % css_class
+        # Adding form-control class to all items not recommended, breaks displays in control center as well.
+        # field.widget.attrs['class'] = '%s form-control' % css_class
+        field.widget.attrs['class'] = css_class
 
     def __init__(self, *args, **kwargs):
         super(BaseBooktypeForm, self).__init__(*args, **kwargs)

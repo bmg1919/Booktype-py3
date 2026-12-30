@@ -329,7 +329,7 @@ class BookSettingsForm(BaseControlForm, forms.Form):
         label=_('Metadata to be filled'),
         choices=[],
         required=False,
-        widget=forms.CheckboxSelectMultiple(),
+        widget=forms.CheckboxSelectMultiple(attrs={'class': 'checkbox-inline'}),
         help_text=_("Select the metadata fields to be filled in book creation wizard (selected fields will be optional)")
     )
 
